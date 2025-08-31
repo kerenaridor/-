@@ -1,0 +1,5 @@
+{
+  "name": "Course Schedule Builder",
+  "description": "An interactive application for building a course schedule for students in the Master's program in Education Technologies.",
+  "requestFramePermissions": []
+}
